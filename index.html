@@ -663,6 +663,117 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
   font-weight:800;font-size:12.5px;display:flex;align-items:center;justify-content:center;flex:none;
 }
 
+
+/* ==================== ПРОФИЛЬ, РЕФЕРАЛКА И ИЗБРАННОЕ ==================== */
+.prof-head{
+  display:flex;align-items:center;gap:12px;
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:14px;margin-bottom:10px;
+}
+.prof-av{
+  width:48px;height:48px;border-radius:15px;flex:none;
+  background:linear-gradient(135deg,#0D7A6F,#10B981);
+  color:#fff;font-weight:900;font-size:19px;
+  display:flex;align-items:center;justify-content:center;
+}
+.prof-av.pro{background:linear-gradient(135deg,#5B21B6,#7C3AED)}
+.prof-name-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.prof-name{font-size:16.5px;font-weight:900;color:var(--tx)}
+.prof-edit-btn{
+  border:0;background:var(--surface2);color:var(--mut);
+  width:26px;height:26px;border-radius:8px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;font-size:12px;
+}
+.prof-edit-btn:hover{color:var(--tx)}
+.prof-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px;
+}
+.ps-box{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:10px 8px;text-align:center;
+}
+.ps-box strong{display:block;font-size:18px;font-weight:900;color:var(--tx);line-height:1.15}
+.ps-box small{display:block;font-size:11px;color:var(--mut);font-weight:600;margin-top:3px}
+
+.sub-card{
+  border-radius:18px;padding:15px;margin-bottom:10px;
+  background:var(--surface);border:1px solid var(--line);
+}
+.sub-card.on{
+  background:linear-gradient(135deg,rgba(91,33,182,.13),rgba(13,122,111,.10));
+  border-color:rgba(109,40,217,.45);
+}
+[data-theme="dark"] .sub-card.on{
+  background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(20,184,166,.12));
+}
+.sub-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.sub-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11px;font-weight:800;padding:4px 9px;border-radius:8px;
+  background:var(--surface2);color:var(--mut);
+}
+.sub-card.on .sub-pill{background:var(--prem);color:#fff}
+.sub-days{font-size:26px;font-weight:900;letter-spacing:-.5px;line-height:1.15;color:var(--tx)}
+.sub-card.on .sub-days{color:var(--prem)}
+.sub-bar-bg{
+  width:100%;height:7px;border-radius:99px;background:var(--line);
+  overflow:hidden;margin:10px 0 8px;
+}
+.sub-bar-fg{
+  height:100%;border-radius:99px;
+  background:linear-gradient(90deg,#6D28D9,#14B8A6);
+  transition:width .3s ease;
+}
+
+.ref-card{
+  background:var(--surface);border:1.5px solid rgba(13,122,111,.35);
+  border-radius:18px;padding:15px;margin-bottom:12px;
+}
+.ref-badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-tx);
+  font-size:11px;font-weight:800;padding:4px 9px;border-radius:8px;margin-bottom:7px;
+}
+.ref-code-box{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  background:var(--surface2);border:1px dashed var(--brand);border-radius:12px;
+  padding:9px 12px;margin:10px 0;
+}
+.ref-code-val{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:14.5px;font-weight:900;letter-spacing:1px;color:var(--tx);
+}
+.ref-link-mini{
+  font-size:11.5px;color:var(--mut);word-break:break-all;margin-bottom:10px;
+}
+.ref-log{margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+.ref-log-row{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12.5px;padding:5px 0;
+}
+.ref-log-row b{color:var(--ok)}
+
+.sec-mini-head{
+  display:flex;align-items:center;justify-content:space-between;
+  margin:14px 0 8px;
+}
+.sec-mini-head h3{margin:0;font-size:14.5px;font-weight:900;color:var(--tx)}
+.sec-mini-head span{font-size:12px;color:var(--mut);font-weight:700}
+
+.biz-entry{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  width:100%;text-align:left;cursor:pointer;font-family:inherit;
+  background:var(--surface);border:1px dashed var(--line);border-radius:15px;
+  padding:12px 14px;margin-top:14px;color:var(--tx);
+}
+.biz-entry:hover{border-color:var(--brand)}
+.biz-back-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:var(--surface);color:var(--tx);
+  border-radius:10px;padding:6px 11px;font-family:inherit;font-size:12.5px;
+  font-weight:700;cursor:pointer;margin-bottom:10px;
+}
+.biz-back-btn:hover{border-color:var(--brand)}
+
 /* ==================== АДАПТИВ ==================== */
 @media(max-width:980px){
   .hero-grid{grid-template-columns:1fr;gap:32px}
@@ -750,7 +861,7 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
             <button class="st-btn on" data-stab="map">Карта</button>
             <button class="st-btn" data-stab="meter">Шумомер</button>
             <button class="st-btn" data-stab="premium">Premium</button>
-            <button class="st-btn" data-stab="biz">Бизнесу</button>
+            <button class="st-btn" data-stab="profile">Профиль</button>
           </div>
           <button class="stage-full-btn" id="stageFullBtn" title="Развернуть приложение на весь экран">⤢ На весь экран</button>
         </div>
@@ -944,20 +1055,107 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
                     </div>
 
                     <div id="premActive" class="card" style="display:none;border-color:var(--prem)">
-                      <div style="font-weight:800;font-size:16px;color:var(--prem)">Premium разблокирован</div>
-                      <div class="c-sub" style="margin:6px 0 14px">Все расширенные фильтры открыты. Ваша почта и одноразовый код нигде не сохранялись и уже удалены из памяти.</div>
+                      <div style="font-weight:800;font-size:16px;color:var(--prem)">Premium активен · <span id="premActiveDays">7 дней</span></div>
+                      <div class="c-sub" id="premActiveSub" style="margin:6px 0 14px">Все расширенные фильтры открыты. Приглашайте друзей в Профиле, чтобы продлить подписку бесплатно.</div>
                       <button class="btn btn-p" id="goMapBtn">Открыть карту</button>
+                      <button class="btn btn-s" id="goRefFromPremBtn">Продлить бесплатно (+7 дней за друга)</button>
                       <button class="btn btn-s" id="logoutPremBtn">Отключить Premium</button>
+                    </div>
+
+                    <div class="card" style="border-style:dashed;border-color:rgba(13,122,111,.45)">
+                      <div style="font-weight:800;font-size:14px">🎁 Неделя Premium бесплатно за каждого друга</div>
+                      <div class="c-sub" style="margin:4px 0 10px">Поделитесь своей ссылкой — как только друг откроет приложение, вам начислится +7 дней PRO.</div>
+                      <button class="btn btn-s" id="premToProfileRefBtn">Пригласить друзей в профиле →</button>
                     </div>
 
                     <div class="credit-note">by khoshjeterov</div>
                   </div>
                 </section>
 
-                <!-- 4. БИЗНЕСУ -->
+                <!-- 4. ПРОФИЛЬ -->
+                <section id="pane-profile" class="pane">
+                  <div class="pad">
+                    <div class="prof-head">
+                      <div class="prof-av" id="profAv">Г</div>
+                      <div style="min-width:0;flex:1">
+                        <div class="prof-name-row">
+                          <span class="prof-name" id="profName">Гость</span>
+                          <button class="prof-edit-btn" id="editNameBtn" title="Изменить имя" aria-label="Изменить имя">✎</button>
+                        </div>
+                        <div class="c-sub" id="profStatusLine">Москва · Базовый доступ</div>
+                      </div>
+                    </div>
+
+                    <div class="prof-stats">
+                      <div class="ps-box"><strong id="statDays">0</strong><small>дней PRO</small></div>
+                      <div class="ps-box"><strong id="statFriends">0</strong><small>друзей</small></div>
+                      <div class="ps-box"><strong id="statFavs">2</strong><small>в избранном</small></div>
+                    </div>
+
+                    <!-- Трекер подписки PRO -->
+                    <div class="sub-card" id="subCard">
+                      <div class="sub-top">
+                        <span class="sub-pill" id="subPill">Базовый тариф</span>
+                        <span style="font-size:12px;font-weight:700;color:var(--mut)" id="subPriceHint">199 ₽ / мес</span>
+                      </div>
+                      <div class="sub-days" id="subDaysText">Подписка не активна</div>
+                      <div class="c-sub" id="subUntilText">Пригласите друга ниже и получите 7 дней PRO бесплатно</div>
+                      <div class="sub-bar-bg"><div class="sub-bar-fg" id="subBarFg" style="width:0%"></div></div>
+                      <div class="c-sub" id="subBarCaption" style="font-size:11.5px">0 из 30 дней · дни за друзей суммируются</div>
+                    </div>
+
+                    <!-- Приглашение друзей (+7 дней PRO) -->
+                    <div class="ref-card">
+                      <span class="ref-badge">🎁 +7 дней PRO за каждого друга</span>
+                      <div style="font-size:16px;font-weight:900;line-height:1.25">Приглашайте друзей и пользуйтесь PRO бесплатно</div>
+                      <div class="c-sub" style="margin-top:4px">За каждого приглашённого друга дарим неделю подписки Premium. Бонусные дни суммируются без ограничений.</div>
+
+                      <div class="ref-code-box">
+                        <div>
+                          <div style="font-size:10.5px;font-weight:700;color:var(--mut);text-transform:uppercase">Ваш код приглашения</div>
+                          <div class="ref-code-val" id="refCodeVal">QUIET-0000</div>
+                        </div>
+                        <button class="z-btn on" id="copyRefCodeBtn" style="padding:7px 11px">Копировать</button>
+                      </div>
+
+                      <div class="ref-link-mini" id="refLinkText"></div>
+
+                      <div class="btn-row">
+                        <button class="btn btn-p" id="shareRefBtn">Поделиться ссылкой</button>
+                        <button class="btn btn-s" id="copyRefLinkBtn" style="flex:0 0 auto;width:auto;padding:0 14px">Ссылка</button>
+                      </div>
+                      <button class="btn btn-prem" id="simInviteBtn" style="margin-top:8px">Друг перешёл по ссылке (+7 дней PRO)</button>
+                      <div class="c-sub" style="text-align:center;font-size:11px;margin-top:6px">Кнопка выше позволяет сразу проверить начисление бонусной недели в демо-версии</div>
+
+                      <div class="ref-log" id="refLogBox" style="display:none">
+                        <div style="font-weight:800;font-size:12.5px;margin-bottom:4px">История начислений</div>
+                        <div id="refLogList"></div>
+                      </div>
+                    </div>
+
+                    <!-- Избранные места -->
+                    <div class="sec-mini-head">
+                      <h3>♥ Избранные места</h3>
+                      <span id="profFavsCount">0 мест</span>
+                    </div>
+                    <div id="profFavsList"></div>
+
+                    <!-- Незаметный переход в B2B демо-кабинет (для владельцев заведений и защиты стартапа) -->
+                    <button class="biz-entry" id="openBizFromProfileBtn">
+                      <div>
+                        <div style="font-weight:800;font-size:13px">Владельцам кафе и коворкингов</div>
+                        <div class="c-sub" style="font-size:11.5px">Демо-кабинет партнёра · 4 000 ₽ / мес</div>
+                      </div>
+                      <span style="font-weight:800;color:var(--brand);font-size:13px">Открыть →</span>
+                    </button>
+                  </div>
+                </section>
+
+                <!-- 5. БИЗНЕСУ (демо-кабинет партнёра) -->
                 <section id="pane-biz" class="pane">
                   <div class="pad">
-                    <span class="biz-chip">Кабинет заведения · 4 000 ₽ / мес</span>
+                    <button class="biz-back-btn" id="bizBackToProfileBtn">← Назад в профиль</button>
+                    <div><span class="biz-chip">Кабинет заведения · 4 000 ₽ / мес</span></div>
                     <div style="font-size:18px;font-weight:900;letter-spacing:-.2px">Кофейня «Тихий Зёрныш»</div>
                     <div class="c-sub" style="margin-bottom:12px">ул. Миклухо-Маклая, 18к1 · Подписка активна</div>
 
@@ -1027,9 +1225,9 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
                   <svg viewBox="0 0 24 24"><path d="M2 18h20l-2-11-5 4-3-6-3 6-5-4-2 11z"></path></svg>
                   <small>Premium</small>
                 </button>
-                <button class="nav-btn" data-tab="biz">
-                  <svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
-                  <small>Бизнесу</small>
+                <button class="nav-btn" data-tab="profile">
+                  <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <small>Профиль</small>
                 </button>
               </nav>
 
@@ -1112,7 +1310,7 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
             <li>Офлайн-карты города и тихие часы</li>
             <li>Расширенный фильтр «Тише 40 дБ»</li>
             <li>Фильтр «Для созвонов» с переговорками</li>
-            <li>В демо-версии MVP — бесплатный тест по коду без карты</li>
+            <li>+7 дней бесплатно за каждого приглашённого друга (и демо-тест на пилоте)</li>
           </ul>
         </div>
         <button class="s-btn s-btn-p" data-jump-tab="premium">Попробовать Premium</button>
@@ -1504,13 +1702,23 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
     revs: saved.revs && Array.isArray(saved.revs[p.id]) ? saved.revs[p.id] : [...p.revs]
   }));
 
+  function makeRefCode(){
+    return 'QUIET-' + String(1000 + Math.floor(Math.random() * 9000));
+  }
+
+  const initialPremUntil = typeof saved.premiumUntil === 'number' ? saved.premiumUntil : 0;
+
   const state = {
     tab: 'map',
     zone: 'sw',
     search: '',
     sel: {},
     favs: Array.isArray(saved.favs) ? saved.favs : [0, 1],
-    premium: false,
+    premiumUntil: initialPremUntil,
+    premium: initialPremUntil > Date.now(),
+    userName: (typeof saved.userName === 'string' && saved.userName.trim()) ? saved.userName.trim() : 'Гость',
+    refCode: (typeof saved.refCode === 'string' && saved.refCode.trim()) ? saved.refCode.trim() : makeRefCode(),
+    invites: Array.isArray(saved.invites) ? saved.invites : [],
     theme: saved.theme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
     lastDb: null,
     measuring: false,
@@ -1645,6 +1853,10 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
         favs: state.favs,
         theme: state.theme,
         qrVisits: state.qrVisits,
+        premiumUntil: state.premiumUntil,
+        userName: state.userName,
+        refCode: state.refCode,
+        invites: state.invites,
         dbs, revs
       }));
     }catch(e){}
@@ -1889,6 +2101,7 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
     else { state.favs.push(id); showToast('Добавлено в избранное'); }
     saveUI();
     renderListAndPins();
+    renderProfile();
   }
 
   function renderListAndPins(){
@@ -2008,6 +2221,7 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
       p.db = Math.max(28, p.db - 3);
       saveUI(); renderListAndPins();
       if(p.id === 1) syncBizSensor();
+      renderProfile();
       openPlace(id);
       showToast('Статус обновлён: ' + p.db + ' дБ');
     };
@@ -2015,6 +2229,7 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
       p.db = Math.min(84, p.db + 4);
       saveUI(); renderListAndPins();
       if(p.id === 1) syncBizSensor();
+      renderProfile();
       openPlace(id);
       showToast('Статус обновлён: ' + p.db + ' дБ');
     };
@@ -2146,15 +2361,149 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
     saveUI();
     renderListAndPins();
     if(p.id === 1) syncBizSensor();
+    renderProfile();
     $('sendCard').style.display = 'none';
     showToast(p.name + ': ' + p.db + ' дБ обновлено на карте');
   };
 
-  // PREMIUM
+  // PREMIUM + ПРОФИЛЬ И РЕФЕРАЛКА
+  const DAY_MS = 24 * 60 * 60 * 1000;
+
+  function getPremiumDaysLeft(){
+    if(!state.premiumUntil || state.premiumUntil <= Date.now()) return 0;
+    return Math.ceil((state.premiumUntil - Date.now()) / DAY_MS);
+  }
+
+  function declDays(n){
+    const m10 = n % 10, m100 = n % 100;
+    if(m10 === 1 && m100 !== 11) return n + ' день';
+    if(m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return n + ' дня';
+    return n + ' дней';
+  }
+
+  function formatUntilDate(ts){
+    try{
+      return new Date(ts).toLocaleDateString('ru-RU', {day:'numeric', month:'long', year:'numeric'});
+    }catch(e){ return ''; }
+  }
+
+  function addPremiumDays(days){
+    const base = (state.premiumUntil && state.premiumUntil > Date.now()) ? state.premiumUntil : Date.now();
+    state.premiumUntil = base + days * DAY_MS;
+    state.premium = true;
+    saveUI();
+    syncPremiumUI();
+    renderChips();
+    renderProfile();
+  }
+
+  function getRefUrl(){
+    const isHttp = /^https?:$/i.test(location.protocol);
+    const base = isHttp
+      ? (location.origin + location.pathname)
+      : 'https://gresso1818b-prog.github.io/tihie-mesta/';
+    return base + '?ref=' + encodeURIComponent(state.refCode) + '#app';
+  }
+
+  async function copyText(str){
+    try{
+      await navigator.clipboard.writeText(str);
+      return true;
+    }catch(e){
+      try{
+        const ta = document.createElement('textarea');
+        ta.value = str; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        return true;
+      }catch(e2){ return false; }
+    }
+  }
+
   function syncPremiumUI(){
+    const days = getPremiumDaysLeft();
+    state.premium = days > 0;
     $('proPill').classList.toggle('on', state.premium);
     $('premForm').style.display = state.premium ? 'none' : 'block';
     $('premActive').style.display = state.premium ? 'block' : 'none';
+    if(state.premium){
+      $('premActiveDays').textContent = 'осталось ' + declDays(days);
+      $('premActiveSub').textContent = 'Активен до ' + formatUntilDate(state.premiumUntil) + '. Все расширенные фильтры открыты. Приглашайте друзей в Профиле, чтобы добавлять по +7 дней бесплатно.';
+    }
+  }
+
+  function renderProfile(){
+    const days = getPremiumDaysLeft();
+    state.premium = days > 0;
+
+    const firstLetter = (state.userName || 'Г').trim().charAt(0).toUpperCase() || 'Г';
+    $('profAv').textContent = firstLetter;
+    $('profAv').classList.toggle('pro', state.premium);
+    $('profName').textContent = state.userName || 'Гость';
+    $('profStatusLine').textContent = state.premium
+      ? ('Москва · PRO активен (' + declDays(days) + ')')
+      : 'Москва · Базовый доступ';
+
+    $('statDays').textContent = days;
+    $('statFriends').textContent = state.invites.length;
+    $('statFavs').textContent = state.favs.length;
+
+    const subCard = $('subCard');
+    subCard.classList.toggle('on', state.premium);
+    if(state.premium){
+      $('subPill').textContent = '★ PRO активен';
+      $('subDaysText').textContent = 'Осталось ' + declDays(days);
+      $('subUntilText').textContent = 'Подписка действует до ' + formatUntilDate(state.premiumUntil);
+      const pct = Math.min(100, Math.max(8, Math.round((days / 30) * 100)));
+      $('subBarFg').style.width = pct + '%';
+      $('subBarCaption').textContent = declDays(days) + ' на балансе · каждый друг добавляет ещё +7 дней';
+    }else{
+      $('subPill').textContent = 'Базовый тариф';
+      $('subDaysText').textContent = '0 дней PRO';
+      $('subUntilText').textContent = 'Пригласите друга ниже — подарим 7 дней PRO бесплатно';
+      $('subBarFg').style.width = '0%';
+      $('subBarCaption').textContent = '0 из 30 дней · дни за приглашённых друзей суммируются';
+    }
+
+    $('refCodeVal').textContent = state.refCode;
+    $('refLinkText').textContent = getRefUrl();
+
+    if(state.invites.length){
+      $('refLogBox').style.display = 'block';
+      $('refLogList').innerHTML = state.invites.slice(0, 6).map(inv =>
+        `<div class="ref-log-row"><span>${inv.who} · <span style="color:var(--mut)">${inv.date}</span></span><b>+${inv.days} дн. PRO</b></div>`
+      ).join('');
+    }else{
+      $('refLogBox').style.display = 'none';
+    }
+
+    // Избранные места внутри профиля
+    const favPlaces = PLACES.filter(p => state.favs.includes(p.id)).sort((a,b) => a.db - b.db);
+    $('profFavsCount').textContent = favPlaces.length + (favPlaces.length === 1 ? ' место' : favPlaces.length >= 2 && favPlaces.length <= 4 ? ' места' : ' мест');
+    $('profFavsList').innerHTML = favPlaces.length ? favPlaces.map(p => {
+      const s = statusOf(p.db);
+      return `<div class="card tap" data-pfav-open="${p.id}">
+        <div class="row">
+          <div class="c-title">${p.name}</div>
+          <div style="display:flex;align-items:center;gap:4px">
+            <span class="badge b-${s.cls}">${s.text} · ${p.db} дБ</span>
+            <button class="fav-btn" data-pfav-del="${p.id}" aria-label="Убрать из избранного" style="color:#EF4444">♥</button>
+          </div>
+        </div>
+        <div class="c-sub">${p.type} · ${p.addr}</div>
+      </div>`;
+    }).join('') : `<div class="card" style="text-align:center;padding:18px">
+      <div class="c-sub" style="margin-bottom:10px">В избранном пока пусто — нажмите ♥ на карточке любого тихого места</div>
+      <button class="btn btn-s" id="emptyFavsGoMap">Перейти к карте</button>
+    </div>`;
+
+    $('profFavsList').querySelectorAll('[data-pfav-open]').forEach(el => {
+      el.onclick = () => openPlace(+el.getAttribute('data-pfav-open'));
+    });
+    $('profFavsList').querySelectorAll('[data-pfav-del]').forEach(btn => {
+      btn.onclick = ev => toggleFav(+btn.getAttribute('data-pfav-del'), ev);
+    });
+    const emptyBtn = $('emptyFavsGoMap');
+    if(emptyBtn) emptyBtn.onclick = () => switchTab('map');
   }
 
   $('openEmailJsBtn').onclick = () => {
@@ -2264,12 +2613,10 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
     }
 
     wipeOtpMemory();
-    state.premium = true;
     $('verifyStep').style.display = 'none';
     $('emailStep').style.display = 'block';
-    syncPremiumUI();
-    renderChips();
-    showToast('Premium разблокирован!');
+    addPremiumDays(7);
+    showToast('Premium активирован на 7 дней!');
   };
 
   $('backEmailBtn').onclick = () => {
@@ -2280,16 +2627,82 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
 
   $('goMapBtn').onclick = () => switchTab('map');
 
+  $('goRefFromPremBtn').onclick = () => switchTab('profile');
+  $('premToProfileRefBtn').onclick = () => switchTab('profile');
+
   $('logoutPremBtn').onclick = () => {
     wipeOtpMemory();
+    state.premiumUntil = 0;
     state.premium = false;
     state.sel.ultra = false;
     state.sel.calls = false;
+    saveUI();
     syncPremiumUI();
     renderChips();
     renderListAndPins();
+    renderProfile();
     showToast('Premium отключён');
   };
+
+  // Действия на вкладке «Профиль»
+  $('editNameBtn').onclick = () => {
+    $('sheet').innerHTML = `
+      <div class="handle"></div>
+      <div class="sheet-top">
+        <div style="font-weight:900;font-size:17px">Имя в профиле</div>
+        <button class="close-x" id="closeNameX" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="c-sub" style="margin-bottom:12px">Отображается только на вашем устройстве.</div>
+      <input id="nameEditInp" class="inp" maxlength="28" placeholder="Например, Султанбек" value="${(state.userName || '').replace(/"/g, '&quot;')}">
+      <button class="btn btn-p" id="saveNameBtn">Сохранить</button>
+    `;
+    $('ov').classList.add('show');
+    $('sheet').classList.add('show');
+    $('closeNameX').onclick = closeSheet;
+    $('saveNameBtn').onclick = () => {
+      const val = $('nameEditInp').value.trim();
+      state.userName = val || 'Гость';
+      saveUI();
+      renderProfile();
+      closeSheet();
+      showToast('Имя обновлено');
+    };
+  };
+
+  $('copyRefCodeBtn').onclick = async () => {
+    await copyText(state.refCode);
+    showToast('Код ' + state.refCode + ' скопирован');
+  };
+
+  $('copyRefLinkBtn').onclick = async () => {
+    await copyText(getRefUrl());
+    showToast('Реферальная ссылка скопирована');
+  };
+
+  $('shareRefBtn').onclick = async () => {
+    const url = getRefUrl();
+    const text = 'Открой «Тихие места» — карта тихих кафе и библиотек Москвы с уровнем шума онлайн! По моей ссылке: ' + url;
+    if(navigator.share){
+      try{
+        await navigator.share({title:'Тихие места', text:'Карта тихих кафе и библиотек Москвы с шумомером', url});
+        return;
+      }catch(e){}
+    }
+    await copyText(text);
+    showToast('Приглашение скопировано — отправьте другу в Telegram');
+  };
+
+  $('simInviteBtn').onclick = () => {
+    const num = state.invites.length + 1;
+    const d = new Date();
+    const dt = String(d.getDate()).padStart(2,'0') + '.' + String(d.getMonth()+1).padStart(2,'0') + ' · ' + String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0');
+    state.invites.unshift({who:'Друг #' + num, days:7, date:dt});
+    addPremiumDays(7);
+    showToast('Друг #' + num + ' присоединился! +7 дней PRO (всего ' + declDays(getPremiumDaysLeft()) + ')');
+  };
+
+  $('openBizFromProfileBtn').onclick = () => switchTab('biz');
+  $('bizBackToProfileBtn').onclick = () => switchTab('profile');
 
   // БИЗНЕСУ
   function syncBizSensor(){
@@ -2342,9 +2755,18 @@ body.app-fullscreen .back-site-btn{display:inline-flex}
   applyTheme();
   syncPremiumUI();
   renderChips();
+  renderProfile();
   syncBizSensor();
   renderBiz();
   setupSiteQr();
+  saveUI();
+
+  try{
+    const refParam = new URLSearchParams(location.search).get('ref');
+    if(refParam && refParam !== state.refCode){
+      setTimeout(() => showToast('Вы пришли по приглашению ' + refParam + ' — добро пожаловать!'), 600);
+    }
+  }catch(e){}
 
   const isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
   if(location.hash === '#app' || isStandalone){
